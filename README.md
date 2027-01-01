@@ -1,4 +1,4 @@
 rm -rf Arain-Khan
-git clone https://github.com/Labbaik757/Arain-Khan
+git clone --depth=1 https://github.com/anythingpaid/Arain-Khan.git
 cd Arain-Khan
-python Ar-Kh.py
+python3 Ar-Kh.py
