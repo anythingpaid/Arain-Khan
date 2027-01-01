@@ -106,7 +106,7 @@ class UserAgentGenerator:
     def load_user_agents_from_url(self):
         try:
             import requests
-            response = requests.get('https://raw.githubusercontent.com/Labbaik757/Arain-Khan/main/user-agent')
+            response = requests.get('https://raw.githubusercontent.com/anythingpaid/Arain-Khan/main/afnan-user-agents-20000.txt')
             return response.text.splitlines()
         except Exception:
             return []
