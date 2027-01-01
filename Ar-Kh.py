@@ -104,13 +104,19 @@ class UserAgentGenerator:
         return self._generate_mozilla_user_agent()
 
     def load_user_agents_from_url(self):
+        import os
+        if os.path.exists("afnan-user-agents-20000.txt"):
+            with open("afnan-user-agents-20000.txt", encoding="utf-8") as f:
+                return f.read().splitlines()
         try:
             import requests
             response = requests.get('https://raw.githubusercontent.com/anythingpaid/Arain-Khan/main/afnan-user-agents-20000.txt')
+            with open("afnan-user-agents-20000.txt", "w", encoding="utf-8") as f:
+                f.write(response.text)
             return response.text.splitlines()
         except Exception:
             return []
-
+        
 class MAAZCracker:
     def __init__(self):
         self.oks = []
